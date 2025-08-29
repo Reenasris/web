@@ -1,0 +1,106 @@
+nav{
+    background-color: maroon;
+    color: burlywood;
+}
+
+nav > h2:hover{
+    color:beige;
+    text-decoration: line-through;
+    font-style: italic;
+    
+}
+
+header{
+    height: px;
+    background-color:rgb(219, 127, 7);
+    color:rgb(70, 33, 16);
+    font-weight: bolder;
+}
+
+header > h1:active{/* click to get color*/
+    
+    color: beige;
+}
+
+header > h1{
+    text-align: center;
+}
+
+section{
+        background-color: maroon;
+}
+
+section > h1:nth-child(2)/* targeting 2nd heading*/
+{
+    color: beige;
+}
+
+section > p:nth-child(6)/* target the last child*/
+{
+    background-color: peru;
+}
+
+
+section > ol >li:nth-child(2n+0)/*"2n+1" for even places*/
+{
+    background-color: rgb(80, 98, 98);
+}
+
+section > ol li:nth-child(2n+1)
+{
+    background-color:plum;
+}
+article > h1{
+    text-align: center;
+}
+article {
+    background-color:saddlebrown;
+    font-weight: bolder;
+    font-size: larger;
+}
+
+article > p{
+    text-align: justify;
+}
+
+article > p::first-letter{
+    font-size:50px;
+
+}
+
+article > p::first-line{
+    font-style: italic;
+}
+
+article > h1::before{
+    content: "***";
+    color:color-mix(in lch longer hue, color percentage, color percentage);
+}
+
+article > h1::after{
+    content: "!!";
+    color: silver;
+}
+
+article::selection{
+    background-color: black;
+    color: blanchedalmond;
+}
+
+article>ol>li::marker{
+    color:silver;
+}
+
+article > ol > li:nth-child(2n)::marker
+{
+    color:darkslategrey;
+}
+
+form > input[type="text"]{
+    background-color: sienna;
+}
+
+.container > a[target="_self"]{
+    font-size: 40px;
+    
+}

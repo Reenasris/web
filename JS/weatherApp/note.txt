@@ -1,0 +1,20 @@
+search : openweathermap
+
+Built-in API request by city name
+You can call by city name or city name, state code and country code. Please note that searching by states available only for the USA locations.
+
+API call:
+
+https://api.openweathermap.org/data/2.5/weather?q={city name}&appid={API key}
+
+
+API KEY:
+59e830ab08ab0302f2cbb62e4f648b85
+
+==> https://api.openweathermap.org/data/2.5/weather?q={city name}&appid=59e830ab08ab0302f2cbb62e4f648b85
+
+
+==> https://api.openweathermap.org/data/2.5/weather?q=chennai&appid=59e830ab08ab0302f2cbb62e4f648b85
+
+==> &units=metric add at end to get celcius
+https://api.openweathermap.org/data/2.5/weather?q=chennai&appid=59e830ab08ab0302f2cbb62e4f648b85&units=metric

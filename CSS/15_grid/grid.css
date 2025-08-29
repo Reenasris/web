@@ -1,0 +1,145 @@
+*{
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.container{
+    height: 90vh;
+    border: 3px solid black;
+    display: grid;/*makes the content to get fixed with the size*/
+   /* grid-template-columns: 200px 250px 220px; gives the separate size of the colmn*/
+   /*grid-template-columns: 1fr 1fr 1fr; /*gives the same size of that column*/
+  /* grid-template-columns: 1fr 1fr;
+   grid-template-rows: 100px 120px 200px; how many rows is there that many rows we can give size*/
+  /* grid-auto-rows: 200px ; gives the samee size for all rows */
+   /*grid-auto-columns: 300px;*/
+   grid-template-columns: 250px 250px 250px;
+   grid-auto-rows:120px ;
+   justify-content: center;/*arranges the every elements in row wise center*/
+   align-content: center;/* here we are not using align-items because using of that property makes to create new rows with boxes
+   grid flex position, box model ,all properties in html*/
+   gap: 10px;
+
+}
+.container > .box{
+    padding: 10px;
+    border: 3px solid red;
+}
+.container >#box1{
+    grid-column: span 3;
+}
+.container >#box3{
+    grid-column: span 2;
+}
+.container >#box2{
+    grid-row: span 2;
+}
+.container >#box8{
+    grid-row: span 2;
+}
+
+.outer{
+    height: 100vh;
+    background: linear-gradient(red, black);
+    gap: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+   /* display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    border:3px solid black;
+    margin:20px;
+    */
+}
+.outer > .inner{
+    width:80vh ;
+    background-color: white;
+    height: 70vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+}
+/*.outer > .inner >.box{
+    height: 40px;
+    display: grid;
+    /*justify-content: center;
+    align-content: center;/*
+    border: 2px solid black;
+    grid-template-columns: 120px 120px 120px;}*/
+.inner >.box{
+    border: 2px solid;
+    background-size: cover;
+    background-position: top;
+    transition: all 1.3s ease-in;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner >#box-1{
+    grid-row: span 2;
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtDZ3-Yw3bgKq-QSpxuvlERsUfa77gz2JJcw&s");
+    border-top-left-radius: 20px;
+}
+.inner >#box-2{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtDZ3-Yw3bgKq-QSpxuvlERsUfa77gz2JJcw&s");
+}
+.inner >#box-3{
+    background-image: url();
+}
+.inner >#box4{
+    grid-column: span 2;
+}
+.inner >#box5{
+    background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtDZ3-Yw3bgKq-QSpxuvlERsUfa77gz2JJcw&s");
+}
+.inner >#box6{
+    background-image: url();
+}
+.inner >#box7{
+    background-image: url();
+}
+.inner > .box:hover{
+    background-position: center;
+}
+
+.outer2{
+    height: 100vh;
+    background-color: lightpink;
+    display: grid;
+    justify-content: center;
+    align-content: center;
+
+}
+.inner2{
+    height: 60vh;
+    width: 60vw;
+    /*border: 3px solid black;*/
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+}
+.card{
+    border: 2px solid white;
+    background-image: linear-gradient(rgb(148, 20, 41));
+}
+
+#card1{
+    grid-column:span 2;
+}
+
+#card4{
+    grid-row: span 2;
+}
+
+#card6{
+    grid-row: span 3;
+}
+#card8{
+    grid-row: span 2;
+}
+
+#card10{
+    grid-column: span 2;
+}

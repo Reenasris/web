@@ -1,0 +1,42 @@
+
+💗better comments-extentions
+
+Terminal:
+----------
+cd .\3_function\
+
+
+😶<!-- shortcuts: -->
+----------
+*ctrl+shift+i ==> inspect
+*clg/ log and enter to get console.log();
+*ctrl+/(forward slash) - to comment the line
+
+🐳<!--NOTES-->
+*js- we can write both in front and back end.It is a programing and scripting language.
+*For write internal js we need <scritp></scritp> tag
+
+*3 keywords to declare variable 
+    *let    - re-declaration not possible , others possible
+    *var    - re-declaration is possible
+    *const  - declaration and initailization should be done in sme line otherwise show error
+
+*typeof - this operator is used to know the datatypes of the variable
+
+🍎//! DataTypes (primitive)
+// we find dadatype by usting typeof operator
+/*
+1.number
+2. String
+3.boolean (t/f)
+4. undefined - any variable that is declared but not initialized . type of undefined is also undefined
+5. null - type of null is object
+6. bigint - prefixed with n
+*/
+
+🍊Non-primitive datatypes:
+    *array
+    *function
+    *object
+
+

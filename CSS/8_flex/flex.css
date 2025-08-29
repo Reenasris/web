@@ -1,0 +1,55 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.con {
+    height: 700px;
+    width: 700px;
+    border: 3px solid black;
+    background-color: darkkhaki;
+
+    display: flex;/* by default in rowsie*/
+    flex-direction:row;/*row / column/ row-reverse/ col-reverse*/
+
+    justify-content:center;/* will arrange all the elements in main axsis {main-axsis is a flex direction}
+    justify-content: space-evenly;*/
+
+    align-items: center;/* it will arrange all elements in cross-axsis 
+    align-items: flex-end;*/
+
+    gap:20px; /*gives space b/w boxes */
+    
+    border-radius: 350px;
+}
+
+.con > .box{
+    height: 120px;
+    width: 120px;
+    border: 3px solid black;
+    background-color: chocolate;
+    border-radius: 60px;
+    /*padding: 38px;
+    padding-top: 45px;*/
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: bolder;
+}
+
+.outer{
+    height: 100vh;
+    width: 100wh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: cadetblue;
+}
+
+/*.outer > .inner{
+    height: 250px;
+    width: 250px;
+    background-color: burlywood;
+}*/

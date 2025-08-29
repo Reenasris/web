@@ -1,0 +1,49 @@
+.nav{
+    background-color:rgb(224, 171, 101);
+    height: 80px;
+
+}
+
+.main{
+    background-color: black;
+    height: 400px;
+
+}
+
+.nav > h1{
+    font-style:italic;
+    text-decoration: underline;
+    text-align: center;
+}
+
+.main > h2{
+    text-align: center;
+    text-transform: uppercase;
+    color:antiquewhite;
+    text-shadow: -2px -3px 1px rgb(241, 196, 49);
+}
+
+.main > p{
+    font-size: 21px;
+    color: white;
+    text-align: justify;/*alinged in both rhe sides*/
+    word-spacing: 5px;
+    letter-spacing: 2px;
+    text-indent: 50px;
+    line-height: 30px;
+    
+}
+
+.main > a{
+    color:burlywood;
+    text-decoration: none;
+    font-size: 21px;
+
+}
+
+ol > li {
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+    background-color: chocolate;
+}

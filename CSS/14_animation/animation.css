@@ -1,0 +1,271 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    background-image: linear-gradient(to right,rgb(250, 129, 224),rgb(79, 255, 181));
+    height: 100vh;
+    width: 100vw;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+}
+
+.outer> .inner{
+    height: 300px;
+    width: 400px;
+    border: 2px solid black;
+    position: relative;
+}
+
+#inner{
+
+}
+
+#box{
+    height: 80px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: rgb(243, 138, 159);
+    animation: move 2s linear infinite alternate;
+}
+
+.box{
+    height: 80px;
+    width: 100px;
+    border: 2px solid black;
+    background-color: rgb(135, 0, 18);
+    animation: rotate 3s ease-in-out infinite ;
+    
+}
+
+#inner2{
+
+}
+
+#box1{
+    position: absolute;
+    
+}
+
+#box2{
+    position: absolute;
+    right: 0;
+}
+
+#box3{
+    position: absolute;
+    bottom: 0;
+    left: 0;
+
+}
+
+#box4{
+    position: absolute;
+    bottom: 0;
+    right:0;
+}
+
+@keyframes move {
+    from{
+        transform: translate(0,0);
+    }
+
+    to{
+        transform: translate(300px,0);
+        border-radius: 50%;
+        background-color: aquamarine;
+    }
+    
+}
+
+@keyframes rotate {
+    from{
+        
+    }
+    to{
+        transform: rotate(360deg);
+        border-radius: 50%;
+        background-color: rgb(32, 18, 94);
+    }
+    
+}
+
+.outer2{
+    height: 100vh;
+    width: 100vw;
+    background-image: linear-gradient(to right,rgb(15, 147, 15),rgb(70, 172, 255));
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.eg{
+    height: 300px;
+    width: 300px;
+    border: 2px solid white;
+    
+    
+}
+
+#eg1{
+    background-color: black;
+    border: none;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    
+}
+
+.spin1{
+    height: 100px;
+    width: 100px;
+    border-bottom: 2px solid rgb(73, 214, 75);
+    border-radius: 50%;
+    box-shadow: 1px 0px 1px rgb(122, 193, 247);
+
+    animation: spinner 1s linear infinite;
+    
+}
+
+@keyframes spinner {
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform:rotate(360deg);
+
+    }
+    
+}
+
+#eg2{
+    border-radius: 50%;
+    animation: spinner 1s linear infinite;
+
+}
+.spin2{
+     height: 100px;
+    width: 100px;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 50%;
+    
+}
+
+#eg3{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 5px;
+    border-radius: 10%;
+    
+}
+
+.jump{
+    height: 40px;
+    width: 40px;
+    /*border: 2px solid white;*/
+    border-radius: 50%;
+    box-shadow: 2px 5px 10px rgb(49, 45, 66);
+}
+
+#jump1{
+    background-color: chartreuse;
+    animation: up-down 3s 1s linear infinite alternate-reverse ;
+}
+
+#jump2{
+    background-color: honeydew;
+    animation: up-down 3s 1.1s linear infinite alternate-reverse ;
+
+}
+#jump3{
+    background-color: tomato;
+    animation: up-down 3s 1.2s linear infinite alternate-reverse ;
+}
+
+#jump4{
+    background-color: rgb(16, 16, 150);
+    animation: up-down 3s 1.3s linear infinite alternate-reverse ;
+    /*animation: name duration timing-function delay iteration-count direction fill-mode;*/
+}
+
+@keyframes up-down {
+    from {
+        transform: translate(65px,130px);
+    }
+    to{
+        transform: translate(-65px,-130px);
+    }
+    
+}
+
+.outer3{
+    /*background-image: linear-gradient(to right,rgb(202, 118, 0),pink);*/
+    height: 100vh;
+    background-color: black;
+    width: 100vw;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    position: relative;
+  
+}
+#img1{
+    position: absolute;
+    top: 0%;
+    right:20%;
+}
+
+.name{
+    border: 1px solid white;
+    height: 300px;
+    width: 800px;
+    background-color: black;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.letter{
+    color: white;
+    margin: 20px;
+    box-shadow: 2px 3px 5px rgb(230, 162, 28);
+    border: 2px solid pink;
+    border-radius: 50%;
+    padding: 9px;
+    font-weight: bold;
+    animation: letter_jumping 1.5s linear infinite alternate ;
+}
+#letter1{
+    animation-delay: 0.0s;
+}
+#letter2{
+    animation-delay: 0.1s;
+}
+#letter3{
+    animation-delay: 0.2s;
+}
+#letter4{
+    animation-delay: 0.3s;
+}
+#letter5{
+    animation-delay: 0.4s;
+}
+@keyframes letter_jumping {
+
+    from{
+        transform: translateY(-80px)
+    }
+    to{
+        transform: translateY(50px);
+
+    }
+    
+}
+

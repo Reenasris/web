@@ -1,0 +1,109 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.outer{
+    height: 100vh;
+    background-color: azure;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius:20px;
+
+}
+
+.outer > .container{
+    height:400px;
+    width: 600px;
+    /*border: 3px solid black;*/
+    display: flex;
+    box-shadow: 0px 8px 8px 0px rgb(100, 100, 100);
+    border-radius: 10px;
+    
+    
+}
+
+.outer > .container>.box1{
+    height: 400px;
+    width: 300px;
+    /*border: 3px solid black;*/
+    /*display:block;
+    padding-top: 40px;
+    padding-left: 20px;
+    */
+    background-color: beige;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-bottom-left-radius: 10px;
+    border-top-left-radius: 10px;
+
+}
+
+.outer>.container>.box1>p{
+    font-style: italic;
+}
+
+.outer>.container>.box1>.icon>button{
+    padding: 10px;
+    border-radius: 1000px;
+    margin-left: 5px;
+    border: none;
+    background-color: cadetblue;
+}
+.outer>.container>.box1>form>input{
+    margin: 5px;
+    padding: 5px;
+    border: none;
+    background-color: rgb(203, 203, 203);
+}
+
+.outer>.container>.box1>h3{
+    color: rgb(71, 71, 71);
+}
+.outer>.container>.box1>button{
+    padding-right: 40px;
+    padding-left: 40px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 20px;
+    background-color: crimson;
+    border: none;
+
+}
+
+.outer>.container>.box2{
+    height: 400px;
+    width: 300px;
+    /*border: 3px solid black;*/
+    background-color:crimson;
+    /*display: block;*/
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    border-bottom-right-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.outer>.container>.box2>h1{
+    color: white;
+}
+.outer>.container>.box2>p{
+    color: white;
+}
+.outer>.container>.box2>button{
+    padding-left: 40px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 40px;
+    border-radius: 20px;
+    background-color: crimson;
+    border-color: white;
+}
